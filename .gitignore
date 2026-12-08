@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+*.log
